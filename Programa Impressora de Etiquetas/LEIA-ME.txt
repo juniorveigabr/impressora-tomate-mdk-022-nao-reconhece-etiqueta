@@ -1,0 +1,33 @@
+PROGRAMA DA IMPRESSORA DE ETIQUETAS (Tomate MDK-022)
+====================================================
+
+COMO ABRIR
+  Dois cliques em "Abrir Impressora de Etiquetas.bat".
+  Funciona em qualquer Windows 10 ou 11, sem instalar nada. Para levar a outro computador,
+  copie esta pasta inteira (por pen drive, e-mail ou nuvem).
+
+COMO USAR
+  1. Troque o rolo na impressora.
+  2. No programa, clique em "Configurar" no rolo que colocou.
+  3. Siga o passo a passo da tela (ele pede para desligar e ligar a impressora e segurar o
+     FEED por 3 segundos). No final imprime uma etiqueta de teste.
+  4. Se a etiqueta saiu errada, clique em "Saiu errado": o programa tenta outra força do
+     sensor sozinho. Quando sair certo, ele guarda a força daquele rolo.
+
+POR QUE ISSO EXISTE (o defeito de 18/12/2026)
+  A impressora parou de achar o espaço entre as etiquetas nos rolos de fundo branco
+  (amarela 60x40 e branca 10x5); só a 10x15 (fundo transparente) funcionava.
+  Solução: aumentar a força da luz do sensor (comando SET GAP 15) e DESLIGAR E LIGAR a
+  impressora antes de calibrar. O ajuste fica gravado na impressora, não no computador:
+  em outro computador ele já vale, o programa só é preciso para trocar de rolo.
+
+ROLO NOVO E AJUSTE DO SENSOR
+  Rolo novo: botão vermelho "+ Novo rolo" (nome, largura, altura e espaço em mm).
+  Força do sensor de cada rolo: setinhas ao lado de "Sensor" (0 a 15; 15 = luz mais forte).
+  A mudança só vale na impressora depois de "Configurar" (que manda o ajuste e pede desligar/ligar).
+  Tudo fica guardado no arquivo rolos.csv desta pasta.
+
+SE O WINDOWS AVISAR
+  Na primeira vez o Windows pode perguntar se quer abrir o arquivo: clique em "Abrir" ou
+  "Executar". Se o programa disser que a impressora não foi encontrada: confira se ela
+  está ligada e no cabo USB, e clique em "Verificar impressora".
